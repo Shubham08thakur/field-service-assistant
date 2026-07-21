@@ -21,9 +21,12 @@ ownership + status-flow rules enforced in code.
    python -m venv venv
    source venv/bin/activate   # Windows: venv\Scripts\activate
    pip install -r requirements.txt
-   # edit .env and set LLM_PROVIDER=gemini plus GEMINI_API_KEY=your_key_here
+   cp ../.env.example .env
+   # edit backend/.env and set GEMINI_API_KEY=your_key_here
    cd ..
    ```
+
+   Important: do not commit `backend/.env` to GitHub. It is ignored by `.gitignore`.
 
 2. Frontend deps:
 
